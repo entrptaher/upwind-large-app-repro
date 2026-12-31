@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.arkor/
+.upwind/
+app/
+payload/
+public/
+instrumentation.js
+upwind.json
+.route-weight-generated
+cache/
+*.log
+.env*
+.vercel/
+.wrangler/
